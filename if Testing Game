@@ -1,0 +1,16 @@
+action = "goal"
+score = 0
+
+if action == 'shoot':
+    print("oh yeas ")
+elif action == 'pass':
+    print("oh pass")
+elif action == 'goal':
+    print("goooooool!")
+    score += 1
+else:
+    print("ajab")
+if score > 0:
+    print(f"OH barandeh shoodi!{score}")
+else:
+    print("bazi loosi bood!")
