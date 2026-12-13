@@ -15,8 +15,18 @@ if score > 0:
 else:
     print("bazi loosi bood!")
 ------------------------------------------------
-num = int(input("Enter :"))
+بخش پذیری
+num = int(input("Enter :"))      
 if(num % 2 == 0) and (num % 5 == 0):
     print(f"number {num} 2 ,5 bakhsh pazir ast.")
 else:
     print(f"number {num} 2 ,5 bakhsh pazir nist.")
+---------------------------------------------------
+بخش پذیری
+num = int(input("Enter :"))
+if num % 2 == 0:
+    print("bar 2 bakhsh pazir ast")
+elif num % 5 == 0:
+    print("bar 5 bakhsh pazir ast")
+else:
+     print("bar 2 , 5 bakhsh pazir nist")
